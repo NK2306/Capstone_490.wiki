@@ -1,0 +1,10 @@
+**Note: The following instruction assumes that you're working on Shin's data**
+
+# 1.Import in data
+* Modify the `nirs_data_folder` variable in `shin_import.m` file to your data location
+* Run the `shin_import.m` script and you should have a protocol named "shin_workload" in your Brainstorm GUI
+
+# 2. Selecting input data
+* Each participant will have a single `.nirs` datafile 
+* Select your desire input file and drop them into the `Files to process` box below
+* [[https://github.com/NK2306/Capstone_490/tree/main/images/Data_selecting.png]]
