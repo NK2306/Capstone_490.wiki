@@ -7,4 +7,8 @@
 # 2. Selecting input data
 * Each participant will have a single `.nirs` datafile 
 * Select your desire input file and drop them into the `Files to process` box below
-* [[https://github.com/NK2306/Capstone_490/tree/main/images/Data_selecting.png]]
+[[https://github.com/NK2306/Capstone_490/blob/main/images/Data_selecting.PNG]]
+* Select `RUN` on the left of the `Files to process` box, the process GUI window should appear
+[[https://github.com/NK2306/Capstone_490/blob/main/images/Select_process.PNG]]
+* Select the `NIRS data preprocess`, the following GUI should appear
+[[https://github.com/NK2306/Capstone_490/blob/main/images/NIRS_process.PNG]]
