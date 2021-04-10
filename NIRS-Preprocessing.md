@@ -12,3 +12,8 @@
 [[https://github.com/NK2306/Capstone_490/blob/main/images/Select_process.PNG]]
 * Select the `NIRS data preprocess`, the following GUI should appear
 [[https://github.com/NK2306/Capstone_490/blob/main/images/NIRS_process.PNG]]
+
+# 3. Selecting process options
+> ## 1. Motion Correction checkbox
+> * Check box to apply motion correction process to raw NIRS data
+> * See [Motion Correction](https://github.com/NK2306/Capstone_490/wiki/Motion-correction) for more details
